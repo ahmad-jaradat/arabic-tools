@@ -1,0 +1,19 @@
+{
+  "name": "arabic-amount-in-words",
+  "version": "1.0.0",
+  "description": "Write money amounts in Arabic and English words (تفقيط) for cheques and invoices, with correct Arabic grammar for 17 currencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["arabic", "tafqit", "tafqeet", "تفقيط", "number-to-words", "amount-in-words", "cheque", "invoice", "currency"],
+  "homepage": "https://mygadgets.ink/tools/amount-in-words/",
+  "repository": { "type": "git", "url": "git+https://github.com/ahmad-jaradat/arabic-tools.git", "directory": "arabic-amount-in-words" },
+  "bugs": "https://github.com/ahmad-jaradat/arabic-tools/issues",
+  "license": "MIT",
+  "author": "Ahmad Jaradat (https://mygadgets.ink)",
+  "engines": { "node": ">=14" },
+  "sideEffects": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "arabic-text-fixer",
+  "version": "1.0.0",
+  "description": "Fix Arabic that shows as separate, backwards letters in apps and engines without Arabic support (Photoshop, After Effects, Unity, PDF and image libraries). Joins letters and reorders the line, and undoes it.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["arabic", "reshaper", "arabic-reshaper", "rtl", "bidi", "presentation-forms", "photoshop", "unity", "after-effects", "pdf"],
+  "homepage": "https://mygadgets.ink/tools/arabic-text-fixer/",
+  "repository": { "type": "git", "url": "git+https://github.com/ahmad-jaradat/arabic-tools.git", "directory": "arabic-text-fixer" },
+  "bugs": "https://github.com/ahmad-jaradat/arabic-tools/issues",
+  "license": "MIT",
+  "author": "Ahmad Jaradat (https://mygadgets.ink)",
+  "engines": { "node": ">=14" },
+  "sideEffects": false
+}
